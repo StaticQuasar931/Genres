@@ -1,11 +1,10 @@
 # StaticQuasar931 Game Genres
 
-A searchable local game browser generated from the provided game lists and the inspected Google Sites HTML.
+A local, searchable game browser.
 
-- Main shell: index.html
-- App code: assets/js/app.js
-- Game data: assets/js/games-data.js
-- Styles: assets/css/styles.css
-- Local covers: assets/images/covers/
+- Real image assets are stored in assets/images/library and assets/images/rawg.
+- Static image repo is the primary source.
+- RAWG is used only as a secondary source for major games and is attributed in the UI.
+- Open mode supports Official StaticQuasar931 links and Local backup-site links.
 
-Total games: 1191
+Games shown after dedupe/filtering: 912
